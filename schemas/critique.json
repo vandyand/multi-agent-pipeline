@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Critique",
+  "type": "object",
+  "properties": {
+    "scores": {
+      "type": "object",
+      "properties": {
+        "clarity": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 10
+        },
+        "accuracy": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 10
+        },
+        "engagement": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 10
+        }
+      },
+      "required": [
+        "clarity",
+        "accuracy",
+        "engagement"
+      ],
+      "additionalProperties": false
+    },
+    "feedback": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "overall_grade": {
+      "type": "string",
+      "enum": [
+        "excellent",
+        "good",
+        "needs_revision",
+        "poor"
+      ]
+    }
+  },
+  "required": [
+    "scores",
+    "feedback",
+    "overall_grade"
+  ],
+  "additionalProperties": false
+}

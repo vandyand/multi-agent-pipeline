@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ResearchQuery",
+  "type": "object",
+  "properties": {
+    "topic": {
+      "type": "string"
+    },
+    "depth": {
+      "type": "string",
+      "enum": [
+        "quick",
+        "detailed",
+        "comprehensive"
+      ]
+    }
+  },
+  "required": [
+    "topic",
+    "depth"
+  ]
+}
